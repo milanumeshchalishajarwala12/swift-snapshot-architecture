@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "933CD092-39E1-4A08-99B8-37D5719631AD"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "41C730A6-8D42-4BBA-9C76-F17B3887C596"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Snapshot architecture demo/Sources/Views/LaunchesView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "15"
+            endingLineNumber = "15"
+            landmarkName = "body"
+            landmarkType = "24">
+            <Locations>
+               <Location
+                  uuid = "41C730A6-8D42-4BBA-9C76-F17B3887C596 - 5c913b622abe4116"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Snapshot_architecture_demo.LaunchesView.body.getter : some"
+                  moduleName = "Snapshot architecture demo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/milanchalishajarwala/Development/Snapshot%20architecture/Snapshot%20architecture%20demo/Snapshot%20architecture%20demo/Sources/Views/LaunchesView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "15"
+                  endingLineNumber = "15">
+               </Location>
+               <Location
+                  uuid = "41C730A6-8D42-4BBA-9C76-F17B3887C596 - 504a53b820edc0ef"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; &lt;&lt;opaque return type of SwiftUI.View.toolbar&lt;&#x3c4;_0_0 where &#x3c4;_1_0: SwiftUI.ToolbarContent&gt;(content: () -&gt; &#x3c4;_1_0) -&gt; some&gt;&gt;.0 in Snapshot_architecture_demo.LaunchesView.body.getter : some"
+                  moduleName = "Snapshot architecture demo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/milanchalishajarwala/Development/Snapshot%20architecture/Snapshot%20architecture%20demo/Snapshot%20architecture%20demo/Sources/Views/LaunchesView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1BDE48B8-FAA9-4559-A709-8A153DA92B38"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Snapshot architecture demo/Sources/Renderers/LaunchesRenderer.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "29"
+            endingLineNumber = "29"
+            landmarkName = "makeListVM(_:)"
+            landmarkType = "9">
+            <Locations>
+               <Location
+                  uuid = "1BDE48B8-FAA9-4559-A709-8A153DA92B38 - df109d669aafaf57"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Snapshot_architecture_demo.makeListVM(Snapshot_architecture_demo.AppSnapshot) -&gt; Swift.Array&lt;Snapshot_architecture_demo.LaunchRowVM&gt;"
+                  moduleName = "Snapshot architecture demo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/milanchalishajarwala/Development/Snapshot%20architecture/Snapshot%20architecture%20demo/Snapshot%20architecture%20demo/Sources/Renderers/LaunchesRenderer.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "29"
+                  endingLineNumber = "29">
+               </Location>
+               <Location
+                  uuid = "1BDE48B8-FAA9-4559-A709-8A153DA92B38 - 9dd05f80103ef785"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Snapshot_architecture_demo.Launch) -&gt; Snapshot_architecture_demo.LaunchRowVM in Snapshot_architecture_demo.makeListVM(Snapshot_architecture_demo.AppSnapshot) -&gt; Swift.Array&lt;Snapshot_architecture_demo.LaunchRowVM&gt;"
+                  moduleName = "Snapshot architecture demo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/milanchalishajarwala/Development/Snapshot%20architecture/Snapshot%20architecture%20demo/Snapshot%20architecture%20demo/Sources/Renderers/LaunchesRenderer.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "30"
+                  endingLineNumber = "30">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "73FA431A-4098-4213-8851-463D24C32B12"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Snapshot architecture demo/Sources/Infrastructure/Services.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "30"
+            endingLineNumber = "30"
+            landmarkName = "fetchUpcoming()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "73FA431A-4098-4213-8851-463D24C32B12 - 802284a6cc318094"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Snapshot_architecture_demo.LiveSpaceXService.RawLaunch) -&gt; Swift.Optional&lt;Snapshot_architecture_demo.Launch&gt; in Snapshot_architecture_demo.LiveSpaceXService.fetchUpcoming() async throws -&gt; Swift.Array&lt;Snapshot_architecture_demo.Launch&gt;"
+                  moduleName = "Snapshot architecture demo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/milanchalishajarwala/Development/Snapshot%20architecture/Snapshot%20architecture%20demo/Snapshot%20architecture%20demo/Sources/Infrastructure/Services.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "31"
+                  endingLineNumber = "31">
+               </Location>
+               <Location
+                  uuid = "73FA431A-4098-4213-8851-463D24C32B12 - 571213a6bc4f8f2e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for Snapshot_architecture_demo.LiveSpaceXService.fetchUpcoming() async throws -&gt; Swift.Array&lt;Snapshot_architecture_demo.Launch&gt;"
+                  moduleName = "Snapshot architecture demo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/milanchalishajarwala/Development/Snapshot%20architecture/Snapshot%20architecture%20demo/Snapshot%20architecture%20demo/Sources/Infrastructure/Services.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "30"
+                  endingLineNumber = "30">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
